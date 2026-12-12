@@ -6,6 +6,7 @@ recipes, custom advancements, and an in-game warp system.
 
 ## Compatibility
 
+- **Craftify version:** 1.2.0
 - **Minecraft version:** 26.2 (Java Edition)
 - **Datapack format:** `min_format` `[107, 1]` / `max_format` `107` (see [pack.mcmeta](pack.mcmeta))
 
