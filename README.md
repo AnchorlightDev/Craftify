@@ -1,37 +1,48 @@
 # Craftify
 
-Craftify is a hand-crafted Minecraft **datapack** for our Survival (SMP) server. It
-tailors gameplay to the way our community plays — revamped mechanics, extra crafting
-recipes, custom advancements, and an in-game warp system.
+**A hand-crafted Minecraft datapack for your SMP.**
 
-## Compatibility
+Craftify tailors survival gameplay to the way your community plays, adding revamped and new crafting recipes, custom advancements, an in-game warp system, and quality-of-life mechanics. Just drop it into your world and reload; no plugins or server software required.
 
-- **Craftify version:** 1.2.0
-- **Minecraft version:** 26.2 (Java Edition)
-- **Datapack format:** `min_format` `[107, 1]` / `max_format` `107` (see [pack.mcmeta](pack.mcmeta))
+[View Documentation](https://anchorlight.dev/docs/products/craftify) | [Anchorlight Products](https://anchorlight.dev/products)
 
-> Earlier releases targeted 1.21.x (`pack_format` 48). The current version has been
-> updated for Minecraft 26.2 and uses the newer `min_format` / `max_format` header
-> introduced in 1.21.9+.
+## Features
 
-## What's inside
-
-- **Recipes** — additional and revamped crafting recipes (`data/craftify/recipe`)
-- **Advancements** — custom progression and recipe unlocks (`data/craftify/advancement`)
-- **Functions** — gameplay mechanics and the warp system (`data/craftify/function`)
-- **Loot tables** — custom drops and the warp tool book (`data/craftify/loot_table`)
+- **Extra & revamped crafting recipes** - new ways to obtain items, balanced for survival
+- **In-game warp system** - create, locate, and manage warp points with a warp book
+- **Custom advancements** - track progression and unlock recipes through gameplay
+- **Quality-of-life mechanics** - small tweaks that make a big difference on your server
+- **Pure vanilla datapack** - no plugins, no mods, no server software required
 
 ## Installation
 
-1. Download/clone this repository.
-2. Zip the contents (so `pack.mcmeta` and `data/` are at the root of the zip), or copy
-   the folder directly.
-3. Drop it into your world's `datapacks/` folder:
-   `<world>/datapacks/Craftify/`
-4. In-game, run `/reload` (or restart the server).
-5. Confirm it loaded with `/datapack list`.
+1. Download or clone this repository.
+2. Zip the contents (so `pack.mcmeta` and `data/` are at the root of the zip), or copy the folder directly into your world's `datapacks/` folder:
+   ```
+   <world>/datapacks/Craftify/
+   ```
+3. In-game, run `/reload` (or restart the server).
+4. Confirm it loaded with `/datapack list`.
 
-## Notes
+## Compatibility
 
-- Requires Minecraft **26.2**. Loading on an older version will report an incompatible
-  pack format.
+| | |
+|---|---|
+| **Craftify version** | 1.2.0 |
+| **Minecraft version** | 26.2+ (Java Edition) |
+| **Datapack format** | `min_format` `[107, 1]` / `max_format` `107` |
+
+## Project Structure
+
+```
+data/
+  craftify/
+    recipe/        # Crafting recipes
+    advancement/   # Custom advancements and recipe unlocks
+    function/      # Gameplay mechanics and warp system
+    loot_table/    # Custom drops and warp book
+```
+
+## License
+
+© 2026 Anchorlight. All rights reserved.
