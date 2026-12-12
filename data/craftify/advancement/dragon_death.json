@@ -16,7 +16,11 @@
 			{
 				"entity":
 				{
-					"type": "minecraft:ender_dragon"
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type": "minecraft:ender_dragon"
+					}
 				}
 			}
 		}
