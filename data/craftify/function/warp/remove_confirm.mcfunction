@@ -1,2 +1,2 @@
 tellraw @s ["",{"text":"Are you sure you want to remove this Warp Point?","bold":true,"underlined":true,"color":"dark_green"},{"text":"\n  ------\n| ","bold":true,"color":"dark_red"},{"text":""},{"text":"CONFIRM","color":"red","click_event":{"action":"run_command","command":"function craftify:warp/remove"}},{"text":" |\n  ------","bold":true,"color":"dark_red"}]
-execute positioned as @e[type=marker,tag=craftify,distance=..64,limit=1,sort=nearest] run particle block_marker{"block_state":{"Name":"barrier"}} ~ ~ ~ 0 0 0 1 1 force
+execute positioned as @e[type=marker,tag=craftify,distance=..64,limit=1,sort=nearest] run particle block_marker{"block_state":{"id":"minecraft:barrier"}} ~ ~ ~ 0 0 0 1 1 force

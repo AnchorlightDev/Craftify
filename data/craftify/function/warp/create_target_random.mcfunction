@@ -4,4 +4,4 @@ execute store result storage craftify:warp_registry random.x double 1 run data g
 execute store result storage craftify:warp_registry random.y double 1 run data get entity @s Pos[1]
 execute store result storage craftify:warp_registry random.z double 1 run data get entity @s Pos[2]
 forceload add ~ ~
-execute align xyz run particle block_marker{"block_state":{"Name":"shroomlight"}} ~0.5 ~0.5 ~0.5 0 0 0 1 1 normal
+execute align xyz run particle block_marker{"block_state":{"id":"minecraft:shroomlight"}} ~0.5 ~0.5 ~0.5 0 0 0 1 1 normal
