@@ -7,11 +7,11 @@
 			"trigger": "minecraft:inventory_changed",
 			"conditions":
 			{
-				"items": 
+				"items":
 				[
 					{
-						"items": ["minecraft:bone_block"],
-						"count": 1
+						"items": "minecraft:bone",
+						"count": 9
 					}
 				]
 			}

@@ -15,8 +15,8 @@
 		},
 		"the_end":
 		{
-			"trigger": "changed_dimension",
-			"conditions": {"to": "the_end"}
+			"trigger": "minecraft:changed_dimension",
+			"conditions": {"to": "minecraft:the_end"}
 		}
 	},
 	"rewards":

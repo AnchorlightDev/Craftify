@@ -16,6 +16,6 @@
 	},
 	"rewards":
 	{
-		"recipes": ["minecraft:end_crystal"]
+		"recipes": ["craftify:end_crystal"]
 	}
 }
